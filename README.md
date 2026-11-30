@@ -1,0 +1,2 @@
+# nextfrontiertech.ai
+AI solutions 
